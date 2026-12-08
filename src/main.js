@@ -23,6 +23,60 @@ const app = document.querySelector('#app')
 
 app.innerHTML = `
   <main class="shell">
+    <aside class="graduation-banner" aria-labelledby="graduation-title">
+      <svg class="graduation-balloons" viewBox="0 0 44 66" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+          <path d="M10 40v6h4v6h4v6h3v6M23 27v10h-3v10h3v10h-2v7M36 42v5h-5v6h-6v6h-4v5" fill="none" stroke="#9cabc8" stroke-width="1" />
+          <g transform="translate(1 14)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#f6bd43" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#d99b28" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#d99b28" />
+          </g>
+          <g transform="translate(28 16)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#29b6ac" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#178f91" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#178f91" />
+          </g>
+          <g transform="translate(15 1)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#467be8" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#2e57bc" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#2e57bc" />
+          </g>
+          <path d="M2 45h2v3H2ZM36 39h3v2h-3ZM28 56h2v3h-2Z" fill="#f6bd43" />
+          <path d="M4 5h2v2H4ZM39 51h2v2h-2Z" fill="#29b6ac" />
+        </svg>
+      <div class="graduation-copy">
+        <img class="graduation-logo" src="./downstate-horizontal.svg" alt="SUNY Downstate Health Sciences University" width="1700" height="600" />
+        <h2 id="graduation-title">Congratulations!</h2>
+        <p class="graduation-class">SUNY Downstate’s<br />Accelerated Nursing Class of 2026</p>
+        <p class="graduation-quote">“One more and it’s done.”</p>
+      </div>
+      <svg class="graduation-balloons graduation-balloons-right" viewBox="0 0 44 66" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+          <path d="M10 40v6h4v6h4v6h3v6M23 27v10h-3v10h3v10h-2v7M36 42v5h-5v6h-6v6h-4v5" fill="none" stroke="#9cabc8" stroke-width="1" />
+          <g transform="translate(1 14)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#f27990" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#d65277" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#d65277" />
+          </g>
+          <g transform="translate(28 16)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#a27ade" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#8055bf" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#8055bf" />
+          </g>
+          <g transform="translate(15 1)">
+            <path d="M5 0h6v1h3v2h1v3h1v9h-1v3h-2v3h-2v2H5v-2H3v-3H1v-3H0V6h1V3h1V1h3Z" fill="#467be8" />
+            <path d="M14 6h2v9h-1v3h-2v3h-2v2H7v-2h3v-2h2v-3h1V9h1Z" fill="#2e57bc" />
+            <path d="M4 4h3v2H5v3H3V6h1Z" fill="#fff" fill-opacity=".7" />
+            <path d="M7 23h2v2h1v1H6v-1h1Z" fill="#2e57bc" />
+          </g>
+          <path d="M2 45h2v3H2ZM36 39h3v2h-3ZM28 56h2v3h-2Z" fill="#f27990" />
+          <path d="M4 5h2v2H4ZM39 51h2v2h-2Z" fill="#a27ade" />
+        </svg>
+    </aside>
     <div class="device-frame">
       <div class="topbar">
         <p class="topbar-meta">Live web app</p>

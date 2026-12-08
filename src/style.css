@@ -69,6 +69,37 @@ body {
   animation: fade-rise 480ms ease-out;
 }
 
+/* A presentational celebration; worksheet controls remain in their existing frame. */
+.graduation-banner {
+  position: relative;
+  isolation: isolate;
+  margin-bottom: 20px;
+  padding: 12px 80px 24px;
+  overflow: hidden;
+  border: 1px solid #cbd3e7;
+  border-top: 4px solid #06113d;
+  border-radius: 18px;
+  background: #f3f5fc;
+  color: #06113d;
+  text-align: center;
+}
+
+.graduation-copy { position: relative; z-index: 1; }
+.graduation-logo { display: block; width: 190px; height: auto; margin: 0 auto 2px; }
+.graduation-banner h2 { margin: 0; font: 400 clamp(25px, 4vw, 32px)/1.15 var(--font-ui); letter-spacing: -.02em; }
+.graduation-class { margin: 10px 0 0; font: 400 18px/1.4 var(--font-ui); }
+.graduation-quote { margin: 12px 0 0; color: #435377; font: 400 16px/1.5 var(--font-body); }
+.graduation-balloons { position: absolute; top: 50%; left: 12px; width: 72px; height: 108px; transform: translateY(-42%); pointer-events: none; }
+.graduation-balloons-right { left: auto; right: 12px; transform: translateY(-42%) scaleX(-1); }
+
+@media (max-width: 520px) {
+  .graduation-banner { padding: 10px 16px 22px; border-radius: 16px; }
+  .graduation-logo { width: 176px; }
+  .graduation-balloons { top: 8px; left: 7px; width: 48px; height: 72px; transform: none; }
+  .graduation-balloons-right { left: auto; right: 7px; transform: scaleX(-1); }
+  .graduation-class { font-size: 17px; }
+}
+
 .device-frame {
   display: grid;
   gap: var(--space-47);
